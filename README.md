@@ -15,7 +15,7 @@
 <a href="https://www.labodin.com/"><img src="https://img.shields.io/badge/ODIN_Lab-labodin.com-1e293b?style=flat-square&logo=vercel&logoColor=e2e8f0&labelColor=0f172a" alt="ODIN Lab" /></a>
 <img src="https://komarev.com/ghpvc/?username=Prdelta&color=38bdf8&style=flat-square&label=Views&labelColor=0f172a" alt="Views" />
 &nbsp;|&nbsp;
-<a href="#english"><img src="https://img.shields.io/badge/EN-English-1e293b?style=flat-square&logoColor=e2e8f0&labelColor=0f172a&color=0ea5e9" alt="EN" /></a>
+
 
 </div>
 
