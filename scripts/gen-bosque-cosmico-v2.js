@@ -167,6 +167,69 @@ function campfire(cx, baseY) {
     `</g>`;
 }
 
+// ---------- torre lejana (detrás del nombre, con volumen) ----------
+function bgTower({ x, top, w, side = 8, seed = 1, antenna = 0, blink = false, blinkBegin = 0 }) {
+  const bottom = 194, h = bottom - top;
+  const rnd = mulberry32(seed);
+  let o = `<g>`;
+  o += `<rect x="${x}" y="${top}" width="${w}" height="${h}" fill="#10264a"/>`;
+  o += `<rect x="${x + w - side}" y="${top}" width="${side}" height="${h}" fill="#16305c"/>`;
+  o += `<rect x="${x}" y="${top}" width="${w}" height="1.5" fill="#5eead4" opacity="0.22"/>`;
+  for (let wy = top + 10; wy < bottom - 10; wy += 13)
+    for (let wx = x + 5; wx < x + w - side - 4; wx += 9)
+      if (rnd() < 0.14)
+        o += `<rect x="${wx}" y="${wy}" width="2.5" height="3.5" fill="${rnd() < 0.72 ? "#7dd3fc" : "#fcd34d"}" opacity="${r1(0.16 + rnd() * 0.22)}"/>`;
+  if (antenna > 0) {
+    const ax = x + Math.round(w / 2) - 1;
+    o += `<rect x="${ax}" y="${top - antenna}" width="2" height="${antenna}" fill="#10264a"/>`;
+    if (blink)
+      o += `<rect x="${ax - 1}" y="${top - antenna - 3}" width="4" height="4" fill="#fb7185"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" begin="${blinkBegin}s" repeatCount="indefinite"/></rect>`;
+  }
+  return o + `</g>`;
+}
+
+// ---------- edificio en primer plano (volumen, ventanas y azotea) ----------
+function fgBuilding({ x, top, w, side = 10, seed = 1, bottom = 200, antenna = 0, antennaX = null, blinkBegin = 0, lit = 0.18, body = "#081428", sideColor = "#12294a", edge = "#2dd4bf", edgeOpacity = 0.5, roofBand = 0, skipBand = null }) {
+  const h = bottom - top;
+  const faceW = w - side;
+  const rnd = mulberry32(seed);
+  let o = `<g>`;
+  // cara frontal (oscura: más cerca = más silueta)
+  o += `<rect x="${x}" y="${top}" width="${faceW}" height="${h}" fill="${body}"/>`;
+  // cara lateral iluminada: da sensación de volumen / profundidad
+  if (side > 0) {
+    o += `<rect x="${x + faceW}" y="${top}" width="${side}" height="${h}" fill="${sideColor}"/>`;
+    o += `<rect x="${x + faceW}" y="${top}" width="1" height="${h}" fill="#ffffff" opacity="0.07"/>`;
+  }
+  if (roofBand > 0) o += `<rect x="${x}" y="${top}" width="${faceW}" height="${roofBand}" fill="${sideColor}" opacity="0.85"/>`;
+  o += `<rect x="${x}" y="${top}" width="${w}" height="2" fill="${edge}" opacity="${edgeOpacity}"/>`;
+  // ventanas titilantes
+  const winW = 3, winH = 4;
+  for (let wy = top + 11; wy < bottom - 10; wy += 12) {
+    if (skipBand && wy > skipBand[0] && wy < skipBand[1]) continue;
+    for (let wx = x + 5; wx <= x + faceW - 5 - winW; wx += 9) {
+      if (rnd() < lit) {
+        const warm = rnd() < 0.32;
+        const op = r1(0.35 + rnd() * 0.35);
+        const col = warm ? "#fcd34d" : "#67e8f9";
+        if (rnd() < 0.07) {
+          const dur = (3 + rnd() * 2.4).toFixed(1), beg = (rnd() * 3).toFixed(1);
+          o += `<rect x="${wx}" y="${wy}" width="${winW}" height="${winH}" fill="${col}" opacity="${op}"><animate attributeName="opacity" values="${op};0.2;${op}" dur="${dur}s" begin="${beg}s" repeatCount="indefinite"/></rect>`;
+        } else {
+          o += `<rect x="${wx}" y="${wy}" width="${winW}" height="${winH}" fill="${col}" opacity="${op}"/>`;
+        }
+      }
+    }
+  }
+  // antena con luz de balizamiento
+  if (antenna > 0) {
+    const ax = antennaX == null ? x + Math.floor(faceW / 2) : antennaX;
+    o += `<rect x="${ax}" y="${top - antenna}" width="2" height="${antenna}" fill="${body}"/>`;
+    o += `<rect x="${ax - 1}" y="${top - antenna - 3}" width="4" height="4" fill="#fb7185"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="${blinkBegin}s" repeatCount="indefinite"/></rect>`;
+  }
+  return o + `</g>`;
+}
+
 // =====================================================================
 // HEADER: Bosque Cósmico v2 (854x200)
 // =====================================================================
@@ -253,6 +316,11 @@ function bosqueBannerV2(W = 854, H = 200) {
   // niebla atmosférica
   land += `<rect x="0" y="160" width="${W}" height="32" fill="#14b8a6" opacity="0.04"/>`;
 
+  // --- torres lejanas con volumen (quedan detrás del nombre) ---
+  land += bgTower({ x: 142, top: 64, w: 26, side: 7, seed: 41, antenna: 6 });
+  land += bgTower({ x: 214, top: 32, w: 32, side: 8, seed: 42, antenna: 8, blink: true, blinkBegin: 0.4 });
+  land += bgTower({ x: 492, top: 26, w: 36, side: 9, seed: 43, antenna: 10, blink: true, blinkBegin: 1.3 });
+
   // --- ciudad mínima en el horizonte (solo silueta + pocas ventanas) ---
   let cityS = "", cityW = "";
   {
@@ -300,23 +368,55 @@ function bosqueBannerV2(W = 854, H = 200) {
   fFire.push(firefly(CLEAR_X - 18, 162, "2.4", "0.6"));
   fFire.push(firefly(CLEAR_X + 22, 152, "2.6", "1.4"));
 
-  // ================= TÍTULO =================
-  // KEVIN PLEYER arriba a la izquierda (como en P1 original) + seudónimo debajo
-  const title =
+  // ================= TÍTULO + CAPAS DE CIUDAD =================
+  // 1) Nombre (detrás de torres medias, delante de torres lejanas)
+  const nameTitle =
     `<g filter="url(#glowBC)" fill="#67e8f9"><animate attributeName="opacity" values="0.45;0.85;0.45" dur="5s" repeatCount="indefinite"/>${pixelRects(NAME, TX, TY, TS)}</g>` +
     `<g fill="#1e3a5f" transform="translate(3,3)">${pixelRects(NAME, TX, TY, TS)}</g>` +
     `<g fill="url(#titleBC)">${pixelRects(NAME, TX, TY, TS)}</g>` +
-    `<g clip-path="url(#titleClipBC)" opacity="0.55"><rect x="-90" y="${TY - 4}" width="64" height="54" fill="url(#shineBC)"><animateTransform attributeName="transform" type="translate" values="0,0;760,0" dur="6.5s" begin="1.2s" repeatCount="indefinite"/></rect></g>` +
+    `<g clip-path="url(#titleClipBC)" opacity="0.55"><rect x="-90" y="${TY - 4}" width="64" height="54" fill="url(#shineBC)"><animateTransform attributeName="transform" type="translate" values="0,0;760,0" dur="6.5s" begin="1.2s" repeatCount="indefinite"/></rect></g>`;
+
+  // 2) Torre central que se superpone al nombre (entre KEVIN y PLEYER); el seudónimo va delante
+  const midFront = fgBuilding({
+    x: 346, top: 38, w: 52, side: 10, seed: 51,
+    antenna: 14, antennaX: 367, blinkBegin: 0.2,
+    lit: 0.2, body: "#0b1c36", sideColor: "#16325a",
+    edge: "#2dd4bf", edgeOpacity: 0.45, skipBand: [58, 96],
+  }) +
+    // segunda torre: roza la base de la "R" de PLEYER
+    fgBuilding({
+      x: 592, top: 48, w: 46, side: 9, seed: 53,
+      antenna: 12, antennaX: 612, blinkBegin: 1.7,
+      lit: 0.18, body: "#0b1c36", sideColor: "#16325a",
+      edge: "#2dd4bf", edgeOpacity: 0.45,
+    });
+
+  // 3) Seudónimo (delante de la torre central)
+  const aliasTitle =
     `<g filter="url(#glowBC)" fill="#5eead4"><animate attributeName="opacity" values="0.35;0.75;0.35" dur="4.5s" begin="0.8s" repeatCount="indefinite"/>${pixelRects(ALIAS, AX, AY, AS)}</g>` +
     `<g fill="#0b2f3a" transform="translate(2,2)">${pixelRects(ALIAS, AX, AY, AS)}</g>` +
     `<g fill="url(#aliasBC)">${pixelRects(ALIAS, AX, AY, AS)}</g>`;
+
+  // 4) Edificio ancho en primer plano: se superpone a la base de "delta" y da profundidad
+  const front = fgBuilding({
+    x: 355, top: 84, w: 136, side: 14, seed: 52,
+    antenna: 16, antennaX: 355, blinkBegin: 0.9,
+    lit: 0.2, body: "#07152b", sideColor: "#12294a",
+    edge: "#14b8a6", edgeOpacity: 0.32, roofBand: 3,
+  }) +
+    // penthouse a la derecha de la azotea (fuera del seudónimo)
+    `<rect x="478" y="76" width="13" height="8" fill="#12294a"/>` +
+    `<rect x="478" y="76" width="13" height="1.5" fill="#2dd4bf" opacity="0.45"/>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
 ${defs}
 ${sky}
 ${land}
+${nameTitle}
+${midFront}
+${aliasTitle}
+${front}
 ${fFire.join("")}
-${title}
 </svg>`;
 }
 
