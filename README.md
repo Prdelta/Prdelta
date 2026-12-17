@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/banner-city.svg" width="100%" alt="Kevin Pleyer — banner pixel art" />
+<img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/banner-bosque-cosmico.svg" width="100%" alt="Kevin Pleyer — bosque cósmico pixel art" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Egresado%20Ing.%20Estad%C3%ADstica%20e%20Inform%C3%A1tica%20%C2%B7%20UNAP;Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full%20Stack;Rust%20%C2%B7%20Apache%20Spark%20%C2%B7%20Sistemas%20Multiagente;Datos%20que%20no%20se%20validan%2C%20no%20existen." alt="Typing SVG" />
@@ -24,13 +24,6 @@
 <a href="#english"><img src="https://img.shields.io/badge/EN-English-30363d?style=for-the-badge&labelColor=0d1117" alt="English" /></a>
 
 </div>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prdelta&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=1f6feb&ring_color=1f6feb" height="155" alt="Estadísticas de GitHub" />
-  <img src="https://streak-stats.demolab.com/?user=Prdelta&hide_border=true&background=0d1117&stroke=1a1f36&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="155" alt="Racha de contribuciones" />
-</p>
 
 ---
 
@@ -158,5 +151,5 @@ Data science, AI and software research at FINESI (UNA Puno) &middot; National Ne
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/footer-city.svg" width="100%" alt="Footer pixel art — Kevin Pleyer" />
+  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/footer-bosque-cosmico.svg" width="100%" alt="Footer pixel art — bosque cósmico" />
 </div>
