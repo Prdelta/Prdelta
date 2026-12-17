@@ -14,9 +14,11 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/divider-bosque.svg" width="100%" alt="" />
+</div>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2338bdf8" width="20" align="absmiddle" alt=""/> Proyectos
+## <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/icons/rocket.svg" width="22" align="absmiddle" alt=""/> Proyectos
 
 | Proyecto | Stack |
 |----------|-------|
@@ -24,13 +26,13 @@
 | **[Dual-Apps-Manager](https://github.com/Prdelta/Dual-Apps-Manager)**<br><sub>Gestor escritorio Rust/egui para herramientas IA</sub> | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![egui](https://img.shields.io/badge/egui-30363d?style=flat-square) |
 | **[dashboard-ml](https://github.com/Prdelta/dashboard-ml)**<br><sub>6 algoritmos supervisados interactivos</sub> | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/ML-f0883e?style=flat-square) |
 
-## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2338bdf8" width="20" align="absmiddle" alt=""/> ODIN Laboratory
+## <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/icons/flask.svg" width="22" align="absmiddle" alt=""/> ODIN Laboratory
 
 Ciencia de datos, IA y software · FINESI-UNA Puno · Red Nacional Labs Innovación Digital (PCM)  
 <a href="https://www.labodin.com/"><img src="https://img.shields.io/badge/ODIN_Lab-labodin.com-1e293b?style=flat-square&logo=vercel&logoColor=38bdf8&labelColor=0f172a" alt="ODIN Lab" /></a>
 <a href="https://github.com/ODIN-LABORATORY"><img src="https://img.shields.io/badge/GitHub_Org-ODIN--LABORATORY-1e293b?style=flat-square&logo=github&logoColor=e2e8f0&labelColor=0f172a" alt="ODIN Lab GH" /></a>
 
-## <img src="https://api.iconify.design/lucide/layers.svg?color=%2338bdf8" width="20" align="absmiddle" alt=""/> Tech Stack
+## <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/icons/layers.svg" width="22" align="absmiddle" alt=""/> Tech Stack
 
 **Languages & Data**
 
@@ -60,7 +62,9 @@ Diseño Experimental · Machine Learning · Series Temporales · Geoestadística
   </picture>
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/divider-bosque.svg" width="100%" alt="" />
+</div>
 
 <div align="center">
   <sub>

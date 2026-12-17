@@ -128,10 +128,22 @@ function pine(x, gy, h, w, color, trunk = "#0a1628") {
 
 // ---------- luciérnaga (titilante, sin deriva agresiva) ----------
 function firefly(x, y, dur, begin) {
+  const dx = 2 + (x % 3), dy = 1 + (y % 3);
+  const drift = (4.5 + (x % 4) * 0.7).toFixed(1);
   return `<g>` +
+    `<animateTransform attributeName="transform" type="translate" values="0,0;${dx},-${dy};-${dx * 0.6},${dy * 0.5};0,0" dur="${drift}s" begin="${begin}s" repeatCount="indefinite"/>` +
     `<rect x="${x - 2}" y="${y - 2}" width="7" height="7" fill="#ffd866" opacity="0.14"/>` +
     `<rect x="${x}" y="${y}" width="3" height="3" fill="#ffe07a">` +
     `<animate attributeName="opacity" values="0.15;1;0.15" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></rect>` +
+    `</g>`;
+}
+
+function shootingStar(vals, dur, begin) {
+  return `<g opacity="0">` +
+    `<animateTransform attributeName="transform" type="translate" values="${vals}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>` +
+    `<animate attributeName="opacity" values="0;0;1;0.9;0;0" keyTimes="0;0.06;0.12;0.25;0.38;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>` +
+    `<rect x="0" y="0" width="4" height="4" fill="#ffffff"/><rect x="6" y="1.5" width="3" height="2.5" fill="#bae6fd" opacity="0.6"/>` +
+    `<rect x="11" y="3.5" width="3" height="2" fill="#bae6fd" opacity="0.35"/><rect x="16" y="5.5" width="3" height="1.5" fill="#bae6fd" opacity="0"/>` +
     `</g>`;
 }
 
@@ -155,6 +167,7 @@ function campfire(cx, baseY) {
 // =====================================================================
 function bosqueBannerV2(W = 854, H = 200) {
   const rnd = mulberry32(20261220);
+  const TX = 179, TY = 14, TS = 6;
 
   const defs = `<defs>
 <linearGradient id="skyBC" x1="0" y1="0" x2="0" y2="1">
@@ -177,22 +190,27 @@ function bosqueBannerV2(W = 854, H = 200) {
   <stop offset="65%" stop-color="#fce7f3"/><stop offset="100%" stop-color="#e0f2fe"/>
 </linearGradient>
 <filter id="glowBC" x="-12%" y="-40%" width="124%" height="180%"><feGaussianBlur stdDeviation="2.2"/></filter>
+<radialGradient id="auroraBC"><stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/><stop offset="55%" stop-color="#14b8a6" stop-opacity="0.06"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+<linearGradient id="shineBC" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="titleClipBC">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</clipPath>
 </defs>`;
 
   // --- cielo base ---
   let sky = `<rect width="${W}" height="${H}" fill="url(#skyBC)"/>`;
-  sky += `<circle cx="140" cy="90" r="140" fill="url(#nebP)"/>`;
-  sky += `<circle cx="500" cy="120" r="150" fill="url(#nebC)"/>`;
-  sky += `<circle cx="750" cy="65" r="110" fill="url(#nebM)"/>`;
+  sky += `<g><animate attributeName="opacity" values="0.7;1;0.7" dur="13s" repeatCount="indefinite"/><circle cx="140" cy="90" r="140" fill="url(#nebP)"/></g>`;
+  sky += `<g><animate attributeName="opacity" values="0.75;1;0.75" dur="17s" begin="1.5s" repeatCount="indefinite"/><circle cx="500" cy="120" r="150" fill="url(#nebC)"/></g>`;
+  sky += `<g><animate attributeName="opacity" values="0.7;1;0.7" dur="21s" begin="0.8s" repeatCount="indefinite"/><circle cx="750" cy="65" r="110" fill="url(#nebM)"/></g>`;
+  sky += `<g><animateTransform attributeName="transform" type="translate" values="-140,0;140,0;-140,0" dur="26s" repeatCount="indefinite"/><ellipse cx="427" cy="18" rx="320" ry="40" fill="url(#auroraBC)"/></g>`;
   sky += makeStars(rnd, W, 130, 72);
 
-  // --- estrella fugaz (una, lenta) ---
-  sky += `<g opacity="0">` +
-    `<animateTransform attributeName="transform" type="translate" values="780,10;560,48;380,90" dur="8s" begin="2s" repeatCount="indefinite"/>` +
-    `<animate attributeName="opacity" values="0;0;1;0.9;0;0" keyTimes="0;0.06;0.12;0.25;0.38;1" dur="8s" begin="2s" repeatCount="indefinite"/>` +
-    `<rect x="0" y="0" width="4" height="4" fill="#ffffff"/><rect x="6" y="1.5" width="3" height="2.5" fill="#bae6fd" opacity="0.6"/>` +
-    `<rect x="11" y="3.5" width="3" height="2" fill="#bae6fd" opacity="0.35"/><rect x="16" y="5.5" width="3" height="1.5" fill="#bae6fd" opacity="0"/>` +
-    `</g>`;
+  // --- estrellas fugaces ---
+  sky += shootingStar("780,10;560,48;380,90", "8", "2");
+  sky += shootingStar("830,66;720,86;610,106", "7.5", "5");
+  sky += shootingStar("168,62;92,76;16,90", "9.5", "12");
 
   // --- luna ---
   sky += `<g><animate attributeName="opacity" values="0.8;1;0.8" dur="7s" repeatCount="indefinite"/><circle cx="100" cy="42" r="50" fill="url(#moonGlowBC)"/></g>`;
@@ -271,11 +289,11 @@ function bosqueBannerV2(W = 854, H = 200) {
 
   // ================= TÍTULO =================
   // KEVIN PLEYER arriba a la izquierda (como en P1 original)
-  const TX = 179, TY = 14, TS = 6;
   const title =
     `<g filter="url(#glowBC)" fill="#67e8f9"><animate attributeName="opacity" values="0.45;0.85;0.45" dur="5s" repeatCount="indefinite"/>${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>` +
     `<g fill="#1e3a5f" transform="translate(3,3)">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>` +
-    `<g fill="url(#titleBC)">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>`;
+    `<g fill="url(#titleBC)">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>` +
+    `<g clip-path="url(#titleClipBC)" opacity="0.55"><rect x="-90" y="${TY - 4}" width="64" height="54" fill="url(#shineBC)"><animateTransform attributeName="transform" type="translate" values="0,0;760,0" dur="6.5s" begin="1.2s" repeatCount="indefinite"/></rect></g>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
 ${defs}
@@ -303,12 +321,16 @@ function bosqueFooterV2(W = 854, H = 70) {
 <radialGradient id="fNebC"><stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.14"/><stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
 <radialGradient id="fPlanetGlow"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
 <radialGradient id="fFireGlow"><stop offset="0%" stop-color="#fb923c" stop-opacity="0.4"/><stop offset="100%" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+<radialGradient id="auroraFBC"><stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/><stop offset="60%" stop-color="#14b8a6" stop-opacity="0.05"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
 </defs>`;
 
   let o = `<rect width="${W}" height="${H}" fill="url(#skyFBC)"/>`;
-  o += `<circle cx="140" cy="38" r="90" fill="url(#fNebP)"/>`;
-  o += `<circle cx="540" cy="44" r="90" fill="url(#fNebC)"/>`;
+  o += `<g><animate attributeName="opacity" values="0.7;1;0.7" dur="11s" repeatCount="indefinite"/><circle cx="140" cy="38" r="90" fill="url(#fNebP)"/></g>`;
+  o += `<g><animate attributeName="opacity" values="0.75;1;0.75" dur="15s" begin="1.2s" repeatCount="indefinite"/><circle cx="540" cy="44" r="90" fill="url(#fNebC)"/></g>`;
+  o += `<g><animateTransform attributeName="transform" type="translate" values="-120,0;120,0;-120,0" dur="22s" repeatCount="indefinite"/><ellipse cx="427" cy="8" rx="300" ry="26" fill="url(#auroraFBC)"/></g>`;
   o += makeStars(rnd, W, 36, 24);
+  o += shootingStar("822,6;700,16;578,26", "6.5", "1.5");
+  o += shootingStar("310,4;190,14;70,24", "7.5", "7");
 
   // mini planeta con anillos
   o += `<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-1.5;0,0" dur="7s" repeatCount="indefinite"/>` +
