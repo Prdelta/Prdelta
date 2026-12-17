@@ -8,7 +8,6 @@
 
 <br/>
 
-🚧 **Construyendo:** **Dual-Apps-Manager** (Rust) · Sistemas multiagente · Spark &nbsp;|&nbsp;
 <a href="https://github.com/Prdelta"><img src="https://img.shields.io/badge/GitHub-Prdelta-1e293b?style=flat-square&logo=github&logoColor=e2e8f0&labelColor=0f172a" alt="GitHub" /></a>
 <a href="mailto:pleyer980m@gmail.com"><img src="https://img.shields.io/badge/Gmail-pleyer980m-1e293b?style=flat-square&logo=gmail&logoColor=38bdf8&labelColor=0f172a" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/kevin-pleyer-portillo-machaca-4a291623b"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Pleyer-1e293b?style=flat-square&logo=linkedin&logoColor=38bdf8&labelColor=0f172a" alt="LinkedIn" /></a>
@@ -23,9 +22,6 @@
 ---
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%2338bdf8" width="18" align="absmiddle"/> Sobre mí
-
-**Egresado** Ing. Estadística e Informática (UNAP) · Puno, 3,800 msnm · Investigador **ODIN Lab** (FINESI-UNA) · Ayudante de cátedra  
-**Data Science · ML · Full Stack** · *"Datos que no se validan, no existen."*
 
 ---
 
@@ -48,9 +44,6 @@ Ciencia de datos, IA y software · FINESI-UNA Puno · Red Nacional Labs Innovaci
 ---
 
 ## <a id="english"></a><img src="https://api.iconify.design/lucide/user.svg?color=%230ea5e9" width="18" align="absmiddle"/> About me
-
-**Graduate** Statistical & Computer Engineering (UNAP) · Puno, 3,800 m · Researcher **ODIN Lab** (FINESI-UNA) · Teaching assistant  
-**Data Science · ML · Full Stack** · *"Data that isn't validated doesn't exist."*
 
 ---
 
@@ -86,8 +79,6 @@ Data science, AI & software research · FINESI-UNA Puno · National Network of D
 `Diseño Experimental` · `Machine Learning` · `Series Temporales` · `Geoestadística` · `Full-Stack` · `APIs` · `Control Calidad` · `Doc. Técnica`
 
 ---
-
-## <img src="https://api.iconify.design/lucide/activity.svg?color=%2338bdf8" width="18" align="absmiddle"/> Activity
 
 <div align="center">
   <picture>
