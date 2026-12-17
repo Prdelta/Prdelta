@@ -43,24 +43,13 @@
 
 ### <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="24" align="absmiddle"/> Proyectos destacados
 
-- **[curador_ai](https://github.com/Prdelta/curador_ai)** — Sistema multiagente que lee datos reales de un ESP32, predice riesgos de conservación y los explica con RAG. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6f42c1?style=flat-square)
-- **[Dual-Apps-Manager](https://github.com/Prdelta/Dual-Apps-Manager)** — Gestor de escritorio en Rust para ejecutar varias herramientas de IA a la vez, cada una con su propia cuenta. ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![egui](https://img.shields.io/badge/egui-30363d?style=flat-square)
-- **[dashboard-ml](https://github.com/Prdelta/dashboard-ml)** — Dashboard interactivo que integra y documenta 6 algoritmos de aprendizaje supervisado. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/ML-f0883e?style=flat-square)
-- **[apche-spark](https://github.com/Prdelta/apche-spark)** — Cluster Apache Spark standalone multi-PC en Windows (1 Master + 1-3 Workers). ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-- **[proyecto_egresados_une](https://github.com/Prdelta/proyecto_egresados_une)** — Modelos Ridge y Lasso aplicados a la predicción del promedio de egresados. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-- **[estadsitica_espacial](https://github.com/Prdelta/estadsitica_espacial)** — Aplicaciones y visualizaciones de geoestadística. ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-### <img src="https://api.iconify.design/lucide/sprout.svg?color=%2358a6ff" width="24" align="absmiddle"/> Ahora mismo
-
-- 🔭 Desarrollando **Dual-Apps-Manager** en Rust
-- 🤖 Explorando **sistemas multiagente** y RAG con datos IoT
-- 📊 Practicando **big data** con Apache Spark
-- 📈 Profundizando en **geoestadística**
+- **[curador_ai](https://github.com/Prdelta/curador_ai)** — Sistema multiagente que predice riesgos de conservación con datos reales de ESP32 y RAG. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6f42c1?style=flat-square)
+- **[Dual-Apps-Manager](https://github.com/Prdelta/Dual-Apps-Manager)** — Gestor de escritorio en Rust para ejecutar varias herramientas de IA a la vez. ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![egui](https://img.shields.io/badge/egui-30363d?style=flat-square)
+- **[dashboard-ml](https://github.com/Prdelta/dashboard-ml)** — Dashboard interactivo con 6 algoritmos de aprendizaje supervisado. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/ML-f0883e?style=flat-square)
 
 ### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2358a6ff" width="24" align="absmiddle"/> ODIN Laboratory
 
-Investigación y formación en ciencia de datos, IA y desarrollo de software de la FINESI (UNA Puno).
-Fundado en 2023 &middot; Red Nacional de Laboratorios de Innovación Digital (PCM) &middot; 163 producciones intelectuales &middot; 8 investigadores RENACYT &middot; software registrado en INDECOPI.
+Investigación en ciencia de datos, IA y software de la FINESI (UNA Puno) &middot; Red Nacional de Laboratorios de Innovación Digital (PCM).
 
 <a href="https://www.labodin.com/"><img src="https://img.shields.io/badge/ODIN%20Laboratory-labodin.com-1f6feb?style=for-the-badge" alt="ODIN Lab" /></a>
 <a href="https://github.com/ODIN-LABORATORY"><img src="https://img.shields.io/badge/GitHub-ODIN--LABORATORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub ODIN Lab" /></a>
@@ -79,24 +68,13 @@ Fundado en 2023 &middot; Red Nacional de Laboratorios de Innovación Digital (PC
 
 ### <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="24" align="absmiddle"/> Featured projects
 
-- **[curador_ai](https://github.com/Prdelta/curador_ai)** — Multi-agent system that reads real ESP32 data, predicts conservation risks and explains them with RAG. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6f42c1?style=flat-square)
-- **[Dual-Apps-Manager](https://github.com/Prdelta/Dual-Apps-Manager)** — Rust desktop manager to run several AI coding tools at once, each with its own account. ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![egui](https://img.shields.io/badge/egui-30363d?style=flat-square)
-- **[dashboard-ml](https://github.com/Prdelta/dashboard-ml)** — Interactive dashboard integrating and documenting 6 supervised learning algorithms. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/ML-f0883e?style=flat-square)
-- **[apche-spark](https://github.com/Prdelta/apche-spark)** — Multi-PC Apache Spark standalone cluster on Windows (1 Master + 1-3 Workers). ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-- **[proyecto_egresados_une](https://github.com/Prdelta/proyecto_egresados_une)** — Ridge and Lasso models applied to graduates' GPA prediction. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-- **[estadsitica_espacial](https://github.com/Prdelta/estadsitica_espacial)** — Geostatistics applications and visualizations. ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-### <img src="https://api.iconify.design/lucide/sprout.svg?color=%2358a6ff" width="24" align="absmiddle"/> Right now
-
-- 🔭 Building **Dual-Apps-Manager** in Rust
-- 🤖 Exploring **multi-agent systems** and RAG with IoT data
-- 📊 Practicing **big data** with Apache Spark
-- 📈 Deepening **geostatistics**
+- **[curador_ai](https://github.com/Prdelta/curador_ai)** — Multi-agent system predicting conservation risks from real ESP32 data with RAG. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6f42c1?style=flat-square)
+- **[Dual-Apps-Manager](https://github.com/Prdelta/Dual-Apps-Manager)** — Rust desktop manager to run several AI tools at once. ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![egui](https://img.shields.io/badge/egui-30363d?style=flat-square)
+- **[dashboard-ml](https://github.com/Prdelta/dashboard-ml)** — Interactive dashboard with 6 supervised learning algorithms. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/ML-f0883e?style=flat-square)
 
 ### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2358a6ff" width="24" align="absmiddle"/> ODIN Laboratory
 
-Data science, AI and software development research and training at FINESI (UNA Puno).
-Founded in 2023 &middot; Member of the National Network of Digital Innovation Labs (PCM) &middot; 163 intellectual outputs &middot; 8 RENACYT-certified researchers &middot; software registered with INDECOPI.
+Data science, AI and software research at FINESI (UNA Puno) &middot; National Network of Digital Innovation Labs (PCM).
 
 <a href="https://www.labodin.com/"><img src="https://img.shields.io/badge/ODIN%20Laboratory-labodin.com-1f6feb?style=for-the-badge" alt="ODIN Lab" /></a>
 <a href="https://github.com/ODIN-LABORATORY"><img src="https://img.shields.io/badge/GitHub-ODIN--LABORATORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub ODIN Lab" /></a>
