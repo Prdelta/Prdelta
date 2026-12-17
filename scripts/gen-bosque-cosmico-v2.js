@@ -26,13 +26,18 @@ const FONT = {
   L: ["X....", "X....", "X....", "X....", "X....", "X....", "XXXXX"],
   Y: ["X...X", "X...X", ".X.X.", "..X..", "..X..", "..X..", "..X.."],
   R: ["XXXXX", "X...X", "X...X", "XXXXX", "X.X..", "X..X.", "X...X"],
+  d: ["....X", "....X", ".XXXX", "X...X", "X...X", "X...X", ".XXXX"],
+  e: [".....", ".....", ".XXXX", "X...X", "XXXXX", "X....", ".XXXX"],
+  l: [".XX..", "..X..", "..X..", "..X..", "..X..", "..X..", ".XXX."],
+  t: ["..X..", "..X..", ".XXX.", "..X..", "..X..", "..X..", "..XX."],
+  a: [".....", ".....", ".XXX.", "....X", ".XXXX", "X...X", ".XXXX"],
   " ": [".....", ".....", ".....", ".....", ".....", ".....", "....."],
 };
 function pixelRects(str, x0, y0, s) {
   let out = "";
   const pitch = 6 * s;
   for (let ci = 0; ci < str.length; ci++) {
-    const g = FONT[str[ci].toUpperCase()];
+    const g = FONT[str[ci]] || FONT[str[ci].toUpperCase()];
     if (!g) continue;
     for (let r = 0; r < 7; r++)
       for (let c = 0; c < 5; c++)
@@ -168,6 +173,11 @@ function campfire(cx, baseY) {
 function bosqueBannerV2(W = 854, H = 200) {
   const rnd = mulberry32(20261220);
   const TX = 179, TY = 14, TS = 6;
+  const NAME = "KEVIN PLEYER", ALIAS = "PRdelta";
+  const AS = 4, AY = 62;
+  const nameW = (NAME.length * 6 - 1) * TS;
+  const aliasW = (ALIAS.length * 6 - 1) * AS;
+  const AX = Math.round(TX + (nameW - aliasW) / 2);
 
   const defs = `<defs>
 <linearGradient id="skyBC" x1="0" y1="0" x2="0" y2="1">
@@ -196,7 +206,10 @@ function bosqueBannerV2(W = 854, H = 200) {
   <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
   <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
-<clipPath id="titleClipBC">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</clipPath>
+<clipPath id="titleClipBC">${pixelRects(NAME, TX, TY, TS)}</clipPath>
+<linearGradient id="aliasBC" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#99f6e4"/><stop offset="50%" stop-color="#5eead4"/><stop offset="100%" stop-color="#7dd3fc"/>
+</linearGradient>
 </defs>`;
 
   // --- cielo base ---
@@ -288,12 +301,15 @@ function bosqueBannerV2(W = 854, H = 200) {
   fFire.push(firefly(CLEAR_X + 22, 152, "2.6", "1.4"));
 
   // ================= TÍTULO =================
-  // KEVIN PLEYER arriba a la izquierda (como en P1 original)
+  // KEVIN PLEYER arriba a la izquierda (como en P1 original) + seudónimo debajo
   const title =
-    `<g filter="url(#glowBC)" fill="#67e8f9"><animate attributeName="opacity" values="0.45;0.85;0.45" dur="5s" repeatCount="indefinite"/>${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>` +
-    `<g fill="#1e3a5f" transform="translate(3,3)">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>` +
-    `<g fill="url(#titleBC)">${pixelRects("KEVIN PLEYER", TX, TY, TS)}</g>` +
-    `<g clip-path="url(#titleClipBC)" opacity="0.55"><rect x="-90" y="${TY - 4}" width="64" height="54" fill="url(#shineBC)"><animateTransform attributeName="transform" type="translate" values="0,0;760,0" dur="6.5s" begin="1.2s" repeatCount="indefinite"/></rect></g>`;
+    `<g filter="url(#glowBC)" fill="#67e8f9"><animate attributeName="opacity" values="0.45;0.85;0.45" dur="5s" repeatCount="indefinite"/>${pixelRects(NAME, TX, TY, TS)}</g>` +
+    `<g fill="#1e3a5f" transform="translate(3,3)">${pixelRects(NAME, TX, TY, TS)}</g>` +
+    `<g fill="url(#titleBC)">${pixelRects(NAME, TX, TY, TS)}</g>` +
+    `<g clip-path="url(#titleClipBC)" opacity="0.55"><rect x="-90" y="${TY - 4}" width="64" height="54" fill="url(#shineBC)"><animateTransform attributeName="transform" type="translate" values="0,0;760,0" dur="6.5s" begin="1.2s" repeatCount="indefinite"/></rect></g>` +
+    `<g filter="url(#glowBC)" fill="#5eead4"><animate attributeName="opacity" values="0.35;0.75;0.35" dur="4.5s" begin="0.8s" repeatCount="indefinite"/>${pixelRects(ALIAS, AX, AY, AS)}</g>` +
+    `<g fill="#0b2f3a" transform="translate(2,2)">${pixelRects(ALIAS, AX, AY, AS)}</g>` +
+    `<g fill="url(#aliasBC)">${pixelRects(ALIAS, AX, AY, AS)}</g>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
 ${defs}

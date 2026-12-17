@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/banner-bosque-cosmico.svg" width="100%" alt="Kevin Pleyer — Bosque Cósmico" />
+<img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/banner-bosque-cosmico.svg" width="100%" alt="Kevin Pleyer · PRdelta — Bosque Cósmico" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38bdf8&center=true&vCenter=true&width=600&lines=Egresado%20Ing.%20Estad%C3%ADstica%20e%20Inform%C3%A1tica%20%C2%B7%20UNAP;Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full%20Stack;Rust%20%C2%B7%20Apache%20Spark%20%C2%B7%20Sistemas%20Multiagente;Datos%20que%20no%20se%20validan%2C%20no%20existen." alt="Ing. Estadística e Informática · Data Science · Machine Learning · Full Stack" />
 
