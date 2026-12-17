@@ -1,15 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f36,100:1f6feb&height=200&section=header&text=Kevin%20Pleyer&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=35&desc=Statistical%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Data%20Scientist&descAlignY=55&descSize=16&descColor=8b949e" width="100%"/>
+<img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/banner-city.svg" width="100%" alt="Kevin Pleyer — banner pixel art" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Egresado%20Ing.%20Estad%C3%ADstica%20e%20Inform%C3%A1tica%20%C2%B7%20UNAP;Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full%20Stack;Rust%20%C2%B7%20Apache%20Spark%20%C2%B7%20Sistemas%20Multiagente;Datos%20que%20no%20se%20validan%2C%20no%20existen." alt="Typing SVG" />
 </a>
 
+🚧 Construyendo: **Dual-Apps-Manager** (Rust) · Sistemas multiagente · Spark
+
 <br/>
 
 <a href="https://github.com/Prdelta"><img src="https://img.shields.io/badge/GitHub-Prdelta-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <a href="mailto:pleyer980m@gmail.com"><img src="https://img.shields.io/badge/Gmail-pleyer980m-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/kevin-pleyer-portillo-machaca-4a291623b"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Pleyer-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://orcid.org/0009-0008-8442-8915"><img src="https://img.shields.io/badge/ORCID-0009--0008--8442--8915-A6CE39?style=flat-square&logo=orcid&logoColor=white" /></a>
 <a href="https://www.labodin.com/"><img src="https://img.shields.io/badge/ODIN%20Lab-labodin.com-1f6feb?style=flat-square&logo=vercel&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Prdelta&color=1f6feb&style=flat-square&label=Views" />
@@ -144,6 +147,8 @@ Data science, AI and software research at FINESI (UNA Puno) &middot; National Ne
   <p>
     <a href="mailto:pleyer980m@gmail.com"><strong>pleyer980m@gmail.com</strong></a>
     &middot;
+    <a href="https://www.linkedin.com/in/kevin-pleyer-portillo-machaca-4a291623b">LinkedIn</a>
+    &middot;
     <a href="https://orcid.org/0009-0008-8442-8915">ORCID</a>
     &middot;
     <a href="https://www.labodin.com/">ODIN Lab</a>
@@ -153,5 +158,5 @@ Data science, AI and software research at FINESI (UNA Puno) &middot; National Ne
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f36,100:1f6feb&height=120&section=footer" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/footer-city.svg" width="100%" alt="Footer pixel art — Kevin Pleyer" />
 </div>
