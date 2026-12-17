@@ -237,7 +237,7 @@ function bosqueBannerV2(W = 854, H = 200) {
   const rnd = mulberry32(20261220);
   const TX = 179, TY = 14, TS = 6;
   const NAME = "KEVIN PLEYER", ALIAS = "PRdelta";
-  const AS = 4, AY = 62;
+  const AS = 4, AY = 64;
   const nameW = (NAME.length * 6 - 1) * TS;
   const aliasW = (ALIAS.length * 6 - 1) * AS;
   const AX = Math.round(TX + (nameW - aliasW) / 2);
@@ -381,7 +381,7 @@ function bosqueBannerV2(W = 854, H = 200) {
     x: 346, top: 38, w: 52, side: 10, seed: 51,
     antenna: 14, antennaX: 367, blinkBegin: 0.2,
     lit: 0.2, body: "#0b1c36", sideColor: "#16325a",
-    edge: "#2dd4bf", edgeOpacity: 0.45, skipBand: [58, 96],
+    edge: "#2dd4bf", edgeOpacity: 0.45, skipBand: [60, 98],
   }) +
     // segunda torre: roza la base de la "R" de PLEYER
     fgBuilding({
@@ -397,16 +397,16 @@ function bosqueBannerV2(W = 854, H = 200) {
     `<g fill="#0b2f3a" transform="translate(2,2)">${pixelRects(ALIAS, AX, AY, AS)}</g>` +
     `<g fill="url(#aliasBC)">${pixelRects(ALIAS, AX, AY, AS)}</g>`;
 
-  // 4) Edificio ancho en primer plano: se superpone a la base de "delta" y da profundidad
+  // 4) Edificio ancho en primer plano: azotea 2 px por debajo de "PRdelta" (sin tapar letras) y con profundidad
   const front = fgBuilding({
-    x: 355, top: 84, w: 136, side: 14, seed: 52,
-    antenna: 16, antennaX: 355, blinkBegin: 0.9,
+    x: 355, top: 94, w: 136, side: 14, seed: 52,
+    antenna: 18, antennaX: 482, blinkBegin: 0.9,
     lit: 0.2, body: "#07152b", sideColor: "#12294a",
     edge: "#14b8a6", edgeOpacity: 0.32, roofBand: 3,
   }) +
     // penthouse a la derecha de la azotea (fuera del seudónimo)
-    `<rect x="478" y="76" width="13" height="8" fill="#12294a"/>` +
-    `<rect x="478" y="76" width="13" height="1.5" fill="#2dd4bf" opacity="0.45"/>`;
+    `<rect x="478" y="86" width="13" height="8" fill="#12294a"/>` +
+    `<rect x="478" y="86" width="13" height="1.5" fill="#2dd4bf" opacity="0.45"/>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
 ${defs}
