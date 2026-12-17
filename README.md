@@ -15,44 +15,13 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/divider-bosque.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/panel-bosque-01.svg" width="100%" align="top" alt="Proyectos — Kevin Pleyer (PRdelta)" />
+  <a href="https://github.com/Prdelta/curador_ai"><img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/panel-bosque-02.svg" width="100%" align="top" alt="curador_ai — Multiagente + ESP32 + RAG para riesgo de conservación" /></a>
+  <a href="https://github.com/Prdelta/Dual-Apps-Manager"><img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/panel-bosque-03.svg" width="100%" align="top" alt="Dual-Apps-Manager — Gestor de escritorio en Rust/egui para herramientas IA" /></a>
+  <a href="https://github.com/Prdelta/dashboard-ml"><img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/panel-bosque-04.svg" width="100%" align="top" alt="dashboard-ml — 6 algoritmos supervisados interactivos" /></a>
+  <a href="https://www.labodin.com/"><img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/panel-bosque-05.svg" width="100%" align="top" alt="ODIN Laboratory — Ciencia de datos, IA y software · FINESI-UNA Puno · Red Nacional Labs Innovación Digital (PCM)" /></a>
+  <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/panel-bosque-06.svg" width="100%" align="top" alt="Tech Stack: Python, R, TypeScript, JavaScript, Java, SQL, React, Next.js, Tailwind, Spring, Laravel, Flask, Docker, Git, Vercel, Firebase, LaTeX — Core: Diseño Experimental, Machine Learning, Series Temporales, Geoestadística, Full-Stack, APIs, Control de Calidad, Doc. Técnica" />
 </div>
-
-## <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/icons/rocket.svg" width="22" align="absmiddle" alt=""/> Proyectos
-
-| Proyecto | Stack |
-|----------|-------|
-| **[curador_ai](https://github.com/Prdelta/curador_ai)**<br><sub>Multiagente + ESP32 + RAG para riesgo de conservación</sub> | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6f42c1?style=flat-square) |
-| **[Dual-Apps-Manager](https://github.com/Prdelta/Dual-Apps-Manager)**<br><sub>Gestor escritorio Rust/egui para herramientas IA</sub> | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![egui](https://img.shields.io/badge/egui-30363d?style=flat-square) |
-| **[dashboard-ml](https://github.com/Prdelta/dashboard-ml)**<br><sub>6 algoritmos supervisados interactivos</sub> | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/ML-f0883e?style=flat-square) |
-
-## <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/icons/flask.svg" width="22" align="absmiddle" alt=""/> ODIN Laboratory
-
-Ciencia de datos, IA y software · FINESI-UNA Puno · Red Nacional Labs Innovación Digital (PCM)  
-<a href="https://www.labodin.com/"><img src="https://img.shields.io/badge/ODIN_Lab-labodin.com-1e293b?style=flat-square&logo=vercel&logoColor=38bdf8&labelColor=0f172a" alt="ODIN Lab" /></a>
-<a href="https://github.com/ODIN-LABORATORY"><img src="https://img.shields.io/badge/GitHub_Org-ODIN--LABORATORY-1e293b?style=flat-square&logo=github&logoColor=e2e8f0&labelColor=0f172a" alt="ODIN Lab GH" /></a>
-
-## <img src="https://raw.githubusercontent.com/Prdelta/Prdelta/main/assets/icons/layers.svg" width="22" align="absmiddle" alt=""/> Tech Stack
-
-**Languages & Data**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cr%2Cts%2Cjs%2Cjava%2Cpostgres&theme=dark&perline=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cr%2Cts%2Cjs%2Cjava%2Cpostgres&theme=light&perline=6">
-  <img src="https://skillicons.dev/icons?i=python%2Cr%2Cts%2Cjs%2Cjava%2Cpostgres&theme=light&perline=6" alt="Lenguajes y datos: Python, R, TypeScript, JavaScript, Java y SQL">
-</picture>
-
-**Web, Backend & DevOps**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cspring%2Claravel%2Cflask%2Cdocker%2Cgit%2Cvercel%2Cfirebase%2Clatex&theme=dark&perline=11">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cspring%2Claravel%2Cflask%2Cdocker%2Cgit%2Cvercel%2Cfirebase%2Clatex&theme=light&perline=11">
-  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cspring%2Claravel%2Cflask%2Cdocker%2Cgit%2Cvercel%2Cfirebase%2Clatex&theme=light&perline=11" alt="Web, backend y DevOps: React, Next.js, Tailwind, Spring Boot, Laravel, Flask, Docker, Git, Vercel, Firebase y LaTeX">
-</picture>
-
-**Core**
-
-Diseño Experimental · Machine Learning · Series Temporales · Geoestadística · Full-Stack · APIs · Control de Calidad · Doc. Técnica
 
 <div align="center">
   <picture>
